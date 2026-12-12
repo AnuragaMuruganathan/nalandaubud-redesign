@@ -46,3 +46,6 @@ next-env.d.ts
 /audit/screens/
 *.log
 assets-original/
+
+.vercel
+.env*
