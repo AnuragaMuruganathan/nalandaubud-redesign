@@ -1,0 +1,67 @@
+{
+  "site": "nalandaubud",
+  "originalUrl": "https://nalandaubud.com/",
+  "originalDomain": "nalandaubud.com",
+  "siteType": "single-page",
+  "industry": "yoga-venue-rental",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "Adobe Garamond Pro (web: EB Garamond)",
+    "allowed": [
+      "EB Garamond"
+    ],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": [
+      "#23437A",
+      "#C45D3E"
+    ],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 64,
+    "maxSectionPaddingPx": 96,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "rich",
+    "allowPinnedSections": false,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#103 Monastic Minimalism",
+    "supporting": [
+      "#60 Typography-First"
+    ],
+    "layout": [
+      "#63 Split-Screen Layout",
+      "#29 Card-Based Layout"
+    ],
+    "interaction": [
+      "#59 Kinetic Typography",
+      "#72 Scroll-Triggered Animation"
+    ]
+  },
+  "notes": [
+    "User: no play/pause, no slide numbers, spacing between blocks <= 5px, Vercel image optimisation off (images.unoptimized)",
+    "2026-12-11 redesign inspired by whensoulsalign / theayurhub / kundalinitantrayoga redesigns (layout and motion only; Nalanda font, colours, assets kept)"
+  ]
+}

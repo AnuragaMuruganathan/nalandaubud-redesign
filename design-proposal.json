@@ -1,0 +1,13 @@
+{
+  "site": "nalandaubud",
+  "industry": "yoga-venue-rental",
+  "style": { "primary": "#103 Monastic Minimalism", "supporting": ["#60 Typography-First"], "layout": ["#63 Split-Screen Layout", "#29 Card-Based Layout"], "interaction": ["#59 Kinetic Typography", "#72 Scroll-Triggered Animation"] },
+  "fonts": ["EB Garamond"],
+  "palette": ["#23437A", "#BC5636"],
+  "hero": "ivory frame: uppercase tracked Garamond 'Venue rental in Ubud' with the last line in terracotta, divided tag grid of event types, and a slowly turning 3D ring of arch-topped shala and garden photo cards on the right",
+  "sections": ["3D arch-card ring hero with tag grid", "navy about split: tall photo stack, uppercase title, three count-up stat cards, founder line", "ivory why: big photo, divided two-column reasons list, two small stacked photos", "navy facilities: intro column + seven expanding tall photo cards", "sand events: divided host list beside photo and included / on-request cards", "terracotta sattvic band: giant sliding words with a fanned stack of photo cards", "navy rounded gallery mosaic with lightbox", "ivory location: divided walks list beside rounded map", "deep-navy contact: title, button row, info cards, two tall photos", "compact navy footer row"],
+  "motifs": ["arch-topped photo cards taken from the shala roof and logo emblem", "the site's own gold Nalanda ornament as the band divider"],
+  "components": ["ArchRing", "StatCount", "FacilityAccordion", "HostList", "SattvicBand", "GalleryLightbox", "NearbyList"],
+  "header": "sticky ivory bar, original navy logo left, menu centre, terracotta pill 'Book the shala' right",
+  "footer": "compact navy band with white logo, menu row, Yoga Alliance badge, contact"
+}
